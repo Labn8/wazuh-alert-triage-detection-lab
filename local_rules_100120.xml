@@ -1,0 +1,11 @@
+<group name="windows,sysmon,">
+  <rule id="100120" level="3">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.originalFileName" type="pcre2">(?i)^(ipconfig|whoami)\.exe$</field>
+    <description>Discovery command: $(win.eventdata.commandLine)</description>
+    <mitre>
+      <id>T1033</id>
+      <id>T1016</id>
+    </mitre>
+  </rule>
+</group>
