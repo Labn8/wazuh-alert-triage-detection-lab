@@ -1,4 +1,4 @@
-# Wazuh SOC Analyst Home Lab
+# Alert-triage-detection-lab
 
 Alert triage, attack simulation and a custom detection rule, using Wazuh and Sysmon on one Windows endpoint.
 
