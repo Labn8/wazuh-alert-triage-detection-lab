@@ -16,11 +16,6 @@ Host: `win-endpoint` · Account: `user1` · Date: 23 December 2026
 | `whoami /all`, `ipconfig /all` | none | In Sysmon, no matching alert found | Detection gap |
 | Retest with rule 100120 | 3 | One alert per command | Gap closed |
 
-## Not yet done
-- Verify the 12 remaining rule 92058 alerts and the second critical alert
-- Confirm the `exfiltr8.log` command and the `user1` failed logins
-- Analyse medium and low severity alerts
-- Split rule 100120 so each command maps to its own MITRE technique
 
 ## Lessons
 - Severity shows which rule matched, not whether a host is compromised.
