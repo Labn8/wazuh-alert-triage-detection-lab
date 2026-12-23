@@ -17,3 +17,14 @@ Alert triage, attack simulation and a custom detection rule, using Wazuh and Sys
 - [Detection rule](rules/local_rules_100120.xml)
 
 Analysis was done with help from Claude, an AI assistant. All activity was in a lab. Names and addresses are placeholders.
+
+## Closing the detection gap
+
+![Dashboard search with no results](screenshots/01-gap.png)
+*Gap: no alert found for whoami or ipconfig.*
+
+![Sysmon record of whoami](screenshots/02-sysmon-evidence.png)
+*Evidence: Sysmon had recorded whoami (selected lines shown).*
+
+![Two alerts from rule 100120](screenshots/03-rule-working.png)
+*Fix: after adding the rule, each command raised an alert.*
